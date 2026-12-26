@@ -1,18 +1,18 @@
 # Hi 👋 I'm Hajar Elyazri
 
----
+🎓 Final-Year AI Engineering Student at ENSAH, Morocco
 
-🤖 AI Engineering Student
+🤖 Building AI-powered applications and data pipelines.
 
-🚀 Learning by building AI-powered projects
-
-🧠 Interested in Machine Learning, LLMs, Data Engineering & Cloud Technologies
+🧠 Passionate about Artificial Intelligence, Data Engineering & Cloud Computing.
 
 🌱 Currently exploring:
-- Generative AI
+- Generative AI, LLMs & AI Agents
 - NLP & Transformers
-- Azure & MLOps
-- Distributed Data Systems
+- Data Engineering & Distributed Systems
+- Cloud Computing, MLOps & DataOps
+
+🔍 Seeking a 6-month internship in AI & Data Engineering starting February 2027.
 
 ---
 
@@ -30,6 +30,8 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" width="50" height="50"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" width="50" height="50"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" width="50" height="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" width="50" height="50"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pytorch/pytorch-original.svg" width="50" height="50"/>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="50" height="50"/>
 </p>
 
@@ -37,6 +39,5 @@
 
 ## 🤝 Connect with me
 
-<a href="https://www.linkedin.com/in/hajar-elyazri" target="_blank">
-  <img src="https://img.shields.io/badge/LinkedIn-Hajar%20Elyazri-8A2BE2?style=for-the-badge&logo=linkedin&logoColor=white&color=8A2BE2" />
-</a>
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Hajar%20Elyazri-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/elyazrihajar/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Hajar%20Elyazri-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white)](https://hajarelyazri.vercel.app/)
