@@ -12,7 +12,7 @@
 - Data Engineering & Distributed Systems
 - Cloud Computing, MLOps & DataOps
 
-🔍 Seeking a 6-month internship in AI & Data Engineering starting February 2027.
+🔍 Seeking a 6-month internship in AI & Data Engineering  2027.
 
 ---
 
